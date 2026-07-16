@@ -1,13 +1,16 @@
 # Compresor INMAC
 
-Aplicacion local para comprimir fotos hasta menos de 1.2 MB desde el navegador.
+Aplicacion local para comprimir fotos y archivos desde el navegador.
 
 ## Como usar
 
 1. Abre `index.html` con doble clic.
-2. Sube o arrastra una imagen.
-3. Pulsa `Comprimir foto`.
-4. Descarga el archivo JPG generado.
+2. Elige la pestana `Imagenes` o `Archivos`.
+3. Sube o arrastra una imagen, PDF, Word, Excel, PowerPoint, TXT o CSV.
+4. Selecciona el tamano objetivo.
+5. Pulsa `Comprimir foto` o `Comprimir archivo`.
+6. Descarga el archivo generado.
 
-La imagen se procesa en tu equipo. No se sube a internet.
+Las imagenes se convierten a JPG. Los archivos se empaquetan como GZIP (`.gz`).
+Todo se procesa en tu equipo. No se sube a internet.
 # compresor

@@ -55,6 +55,31 @@ body {
   margin-bottom: 24px;
 }
 
+.tabs {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 4px;
+  margin-bottom: 18px;
+}
+
+.tab {
+  min-height: 42px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.tab.is-active {
+  background: var(--brand);
+  color: #fff;
+}
+
 .eyebrow {
   margin: 0 0 6px;
   color: var(--brand);
@@ -150,6 +175,10 @@ h2 {
   fill: currentColor;
 }
 
+.file-icon {
+  background: var(--accent);
+}
+
 .drop-title {
   font-size: 1.35rem;
   font-weight: 800;
@@ -235,6 +264,28 @@ select {
   object-fit: contain;
 }
 
+.file-preview {
+  min-height: 260px;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.12), transparent 40%),
+    #fff;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+
+.file-chip {
+  min-width: 120px;
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--brand);
+  color: var(--brand);
+  background: #f0fdfa;
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
 .summary {
   background: #fff;
   border: 1px solid var(--line);
@@ -289,6 +340,10 @@ dd {
   .panel,
   .result {
     grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    width: 100%;
   }
 
   .limit-badge {
